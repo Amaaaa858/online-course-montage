@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Курс по монтажу видео от Даниила. Научись зарабатывать на монтаже за 30 дней без опыта и сложного софта. Premiere Pro, фриланс, первые деньги.">
+    <title>Монтаж видео с нуля — Курс от Даниила | Зарабатывай на монтаже за 30 дней</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="logo">
+                <span class="logo-icon">▶</span>
+                <span class="logo-text">Montage<span class="logo-accent">Pro</span></span>
+            </a>
+            <a href="#pricing" class="btn btn-primary btn-nav">Купить курс</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Nav Overlay (outside header to avoid backdrop-filter stacking context) -->
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#about">О курсе</a></li>
+        <li><a href="#program">Программа</a></li>
+        <li><a href="#reviews">Отзывы</a></li>
+        <li><a href="#pricing">Тарифы</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+        <button class="nav-close" id="navClose" aria-label="Закрыть меню">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+    </ul>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-image"></div>
+        <div class="hero-bg-grid"></div>
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+        <div class="container hero-container">
+            <div class="hero-badge fade-up">
+                <span class="badge-dot"></span>
+                Онлайн-курс от Даниила
+            </div>
+            <h1 class="hero-title fade-up delay-1">
+                Научись зарабатывать<br>на <span class="gradient-text">монтаже видео</span><br>за 30 дней
+            </h1>
+            <p class="hero-subtitle fade-up delay-2">
+                Без опыта и сложного софта. Premiere Pro, работа с заказчиками, выход на фриланс и первые деньги.
+            </p>
+            <div class="hero-buttons fade-up delay-3">
+                <a href="#pricing" class="btn btn-primary btn-lg">
+                    <span>Начать обучение</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a href="#about" class="btn btn-outline btn-lg">Подробнее</a>
+            </div>
+            <div class="hero-stats fade-up delay-4">
+                <div class="stat-item">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">учеников</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">10</span>
+                    <span class="stat-label">видео-уроков</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">30</span>
+                    <span class="stat-label">дней до результата</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- For Who Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header fade-up">
+                <span class="section-badge">Для кого</span>
+                <h2 class="section-title">Этот курс <span class="gradient-text">для тебя</span>, если ты...</h2>
+            </div>
+            <div class="bento-grid fade-up delay-1">
+                <div class="bento-card bento-wide bento-beginner bento-glow">
+                    <div class="bento-content">
+                        <h3 class="bento-title">Новичок без опыта</h3>
+                        <p class="bento-text">Ты никогда не монтировал, но хочешь научиться и начать зарабатывать на этом навыке.</p>
+                    </div>
+                    <div class="bento-img-wrapper">
+                        <img src="assets/images/bento-1.png" alt="Для новичков">
+                    </div>
+                </div>
+                
+                <div class="bento-card bento-tall bento-remote bento-glow">
+                    <div class="bento-content">
+                        <h3 class="bento-title">Хочешь работать из дома</h3>
+                        <p class="bento-text">Тебе нужна свобода и гибкий график. Монтаж — идеальная удалённая работа.</p>
+                    </div>
+                    <div class="bento-remote-img">
+                        <img src="assets/images/bento-2.png" alt="Удалённая работа">
+                    </div>
+                </div>
+                
+                <div class="bento-card bento-wide bento-income bento-glow">
+                    <div class="bento-content">
+                        <h3 class="bento-title">Нужен доп. доход</h3>
+                        <p class="bento-text">Ты хочешь зарабатывать от 500€ в месяц на монтаже, работая в удобное время.</p>
+                    </div>
+                    <div class="bento-img-wrapper">
+                        <img src="assets/images/bento-3.png" alt="Доп. доход">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What's Inside Section -->
+    <section class="section" id="inside" style="background: #000000;">
+        <div class="container">
+            <div class="inside-wrapper">
+                <div class="inside-left fade-up">
+                    <h2 class="inside-title">Что внутри<br>нашего курса<br>по монтажу:</h2>
+                </div>
+                <div class="inside-right fade-up delay-1">
+                    <div class="inside-grid">
+                        <div class="inside-item">
+                            <div class="inside-stat">
+                                <span class="stat-num">10</span>
+                                <span class="stat-text faded-text">уроков</span>
+                            </div>
+                            <p class="stat-desc">От основ до продвинутых техник</p>
+                        </div>
+                        <div class="inside-item">
+                            <div class="inside-stat">
+                                <span class="stat-num">30</span>
+                                <span class="stat-text faded-text">дней</span>
+                            </div>
+                            <p class="stat-desc">До первых стабильных результатов</p>
+                        </div>
+                        <div class="inside-item">
+                            <div class="inside-stat">
+                                <span class="stat-num">5</span>
+                                <span class="stat-text faded-text">проектов</span>
+                            </div>
+                            <p class="stat-desc">Для твоего сильного портфолио</p>
+                        </div>
+                        <div class="inside-item">
+                            <div class="inside-stat">
+                                <span class="stat-num">100</span>
+                                <span class="stat-text faded-text">%</span>
+                            </div>
+                            <p class="stat-desc">Только полезная практика без воды</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="sticky-results-section" id="results">
+        <div class="container">
+            <div class="section-header fade-up" style="text-align: center; margin-bottom: 64px;">
+                <span class="section-badge">Результат</span>
+                <h2 class="section-title">Что ты <span class="gradient-text">получишь</span> после курса</h2>
+            </div>
+            <div class="sticky-cards-container">
+                <div class="sticky-card sticky-card-1">
+
+                    <div class="sticky-card-content">
+                        <div class="sticky-card-text">
+                            <h3>Первый заработок</h3>
+                            <p>Заработаешь первые деньги на монтаже ещё во время прохождения курса. Многие ученики находят первых клиентов уже на 2-й неделе обучения.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="sticky-card sticky-card-2">
+
+                    <div class="sticky-card-content">
+                        <div class="sticky-card-text">
+                            <h3>Портфолио</h3>
+                            <p>Создашь 3-5 сильных проектов для портфолио, которые привлекут заказчиков и покажут твой профессиональный уровень.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="sticky-card sticky-card-3">
+
+                    <div class="sticky-card-content">
+                        <div class="sticky-card-text">
+                            <h3>Понимание рынка</h3>
+                            <p>Узнаешь, где искать клиентов, сколько брать за работу и как вести переговоры. Получишь готовые скрипты и шаблоны.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="sticky-card sticky-card-4">
+
+                    <div class="sticky-card-content">
+                        <div class="sticky-card-text">
+                            <h3>Навык монтажа</h3>
+                            <p>Освоишь Premiere Pro на профессиональном уровне, включая цветокоррекцию, саунд-дизайн и motion-графику.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Section -->
+    <section class="section section-dark" id="program">
+        <div class="container">
+            <div class="section-header fade-up">
+                <span class="section-badge">Программа</span>
+                <h2 class="section-title"><span class="gradient-text">5 модулей</span> курса</h2>
+            </div>
+            <div class="timeline fade-up delay-1">
+                <div class="timeline-line"></div>
+                
+                <div class="timeline-item right">
+                    <div class="timeline-image fade-up">
+                        <img src="assets/images/mod-1.png" alt="Основы монтажа">
+                    </div>
+                    <div class="timeline-divider">
+                        <div class="timeline-node">1</div>
+                    </div>
+                    <div class="timeline-content fade-up delay-1">
+                        <h4>МОДУЛЬ 1. Введение и основы</h4>
+                        <ul class="timeline-lessons">
+                            <li>Терминология и форматы видео</li>
+                            <li>Принципы монтажа и склейки</li>
+                            <li>Основы правильного сторителлинга</li>
+                            <li>Подготовка рабочего материала</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item left">
+                    <div class="timeline-content fade-up">
+                        <h4>МОДУЛЬ 2. Секреты Premiere Pro</h4>
+                        <ul class="timeline-lessons">
+                            <li>Интерфейс и настройка воркспейса</li>
+                            <li>Работа с продвинутыми инструментами</li>
+                            <li>Горячие клавиши для скорости</li>
+                            <li>Таймлайн и управление слоями</li>
+                            <li class="timeline-bonus">+ плагины для оптимизации</li>
+                        </ul>
+                    </div>
+                    <div class="timeline-divider">
+                        <div class="timeline-node">2</div>
+                    </div>
+                    <div class="timeline-image fade-up delay-1">
+                        <img src="assets/images/mod-2.png" alt="Работа в Premiere Pro">
+                    </div>
+                </div>
+
+                <div class="timeline-item right">
+                    <div class="timeline-image fade-up">
+                        <img src="assets/images/mod-3.png" alt="Эффекты и звук">
+                    </div>
+                    <div class="timeline-divider">
+                        <div class="timeline-node">3</div>
+                    </div>
+                    <div class="timeline-content fade-up delay-1">
+                        <h4>МОДУЛЬ 3. Саунд-дизайн и Эффекты</h4>
+                        <ul class="timeline-lessons">
+                            <li>Основы работы со звуком</li>
+                            <li>Базовая цветокоррекция (Color Grading)</li>
+                            <li>Сведение звука и саунд-дизайн</li>
+                            <li>Добавление motion-графики и титров</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item left">
+                    <div class="timeline-content fade-up">
+                        <h4>МОДУЛЬ 4. Поиск заказчиков</h4>
+                        <ul class="timeline-lessons">
+                            <li>Упаковка портфолио с нуля</li>
+                            <li>Регистрация на биржах (Upwork, FL)</li>
+                            <li>Холодные рассылки в соцсетях</li>
+                            <li>Эффективные переговоры с клиентами</li>
+                        </ul>
+                    </div>
+                    <div class="timeline-divider">
+                        <div class="timeline-node">4</div>
+                    </div>
+                    <div class="timeline-image fade-up delay-1">
+                        <img src="assets/images/mod-4.png" alt="Поиск клиентов">
+                    </div>
+                </div>
+
+                <div class="timeline-item right">
+                    <div class="timeline-image fade-up">
+                        <img src="assets/images/mod-5.png" alt="Заработок">
+                    </div>
+                    <div class="timeline-divider">
+                        <div class="timeline-node">5</div>
+                    </div>
+                    <div class="timeline-content fade-up delay-1">
+                        <h4>МОДУЛЬ 5. Масштабирование дохода</h4>
+                        <ul class="timeline-lessons">
+                            <li>Ценообразование на старте</li>
+                            <li>Как повышать чек за услуги</li>
+                            <li>Долгосрочное сотрудничество</li>
+                            <li>Масштабирование и делегирование</li>
+                            <li class="timeline-bonus">+ шаблоны коммерческих предложений</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bonuses -->
+            <div class="timeline-bonuses fade-up">
+                <div class="bonus-badge">БОНУСЫ:</div>
+                <div class="bonuses-grid">
+                    <div class="bonus-tag"><span class="bonus-plus">+</span> Доступ к приватному чату</div>
+                    <div class="bonus-tag"><span class="bonus-plus">+</span> Таблица-шаблон учета доходов</div>
+                    <div class="bonus-tag"><span class="bonus-plus">+</span> Уроки по нейросетям для монтажа</div>
+                    <div class="bonus-tag"><span class="bonus-plus">+</span> Набор пресетов и звуков</div>
+                    <div class="bonus-tag"><span class="bonus-plus">+</span> Доступ к материалам навсегда</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section" id="reviews">
+        <div class="container">
+            <div class="section-header fade-up">
+                <span class="section-badge">Отзывы</span>
+                <h2 class="section-title">Что говорят <span class="gradient-text">ученики</span></h2>
+            </div>
+            <div class="cards-grid cards-3 fade-up delay-1">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">А</div>
+                        <div>
+                            <div class="review-name">Алексей</div>
+                            <div class="review-role">Фрилансер</div>
+                        </div>
+                    </div>
+                    <p class="review-text">«За первый месяц после курса я заработал 800€ на монтаже. Лучшая инвестиция в себя!»</p>
+                    <div class="review-income">+800€ / мес</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">М</div>
+                        <div>
+                            <div class="review-name">Мария</div>
+                            <div class="review-role">Студентка</div>
+                        </div>
+                    </div>
+                    <p class="review-text">«Никогда не думала, что смогу зарабатывать на монтаже. Даниил объясняет очень понятно!»</p>
+                    <div class="review-income">+500€ / мес</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">Д</div>
+                        <div>
+                            <div class="review-name">Дмитрий</div>
+                            <div class="review-role">Блогер</div>
+                        </div>
+                    </div>
+                    <p class="review-text">«Начал монтировать свои видео сам и сэкономил кучу денег. А потом начал брать заказы!»</p>
+                    <div class="review-income">+1200€ / мес</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section section-dark" id="pricing">
+        <div class="container">
+            <div class="section-header fade-up">
+                <span class="section-badge">Тарифы</span>
+                <h2 class="section-title">Выбери свой <span class="gradient-text">тариф</span></h2>
+            </div>
+            <div class="pricing-grid fade-up delay-1">
+                <div class="pricing-card">
+                    <div class="pricing-name">Базовый</div>
+                    <div class="pricing-price">49<span class="pricing-currency">€</span></div>
+                    <ul class="pricing-features">
+                        <li>✓ 10 видео-уроков</li>
+                        <li>✓ Доступ навсегда</li>
+                        <li>✓ Чек-листы</li>
+                        <li class="muted">✗ Разборы работ</li>
+                        <li class="muted">✗ Поддержка куратора</li>
+                        <li class="muted">✗ VIP-чат с Даниилом</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-full">Выбрать</a>
+                </div>
+                <div class="pricing-card pricing-popular">
+                    <div class="popular-badge">Популярный</div>
+                    <div class="pricing-name">Стандарт</div>
+                    <div class="pricing-price">99<span class="pricing-currency">€</span></div>
+                    <ul class="pricing-features">
+                        <li>✓ 10 видео-уроков</li>
+                        <li>✓ Доступ навсегда</li>
+                        <li>✓ Чек-листы</li>
+                        <li>✓ Разборы работ</li>
+                        <li>✓ Поддержка куратора</li>
+                        <li class="muted">✗ VIP-чат с Даниилом</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-full">Выбрать</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-name">VIP</div>
+                    <div class="pricing-price">199<span class="pricing-currency">€</span></div>
+                    <ul class="pricing-features">
+                        <li>✓ 10 видео-уроков</li>
+                        <li>✓ Доступ навсегда</li>
+                        <li>✓ Чек-листы</li>
+                        <li>✓ Разборы работ</li>
+                        <li>✓ Поддержка куратора</li>
+                        <li>✓ VIP-чат с Даниилом</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-full">Выбрать</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Urgency Section -->
+    <section class="section urgency-section">
+        <div class="container">
+            <div class="urgency-card fade-up">
+                <div class="urgency-glow"></div>
+                <div class="urgency-content">
+                    <span class="urgency-badge">⚡ Ограниченное предложение</span>
+                    <h2 class="urgency-title">Осталось <span class="gradient-text" id="spotsLeft">12</span> мест</h2>
+                    <p class="urgency-text">После заполнения набор будет закрыт. Не упусти свой шанс начать зарабатывать на монтаже!</p>
+                    <div class="countdown" id="countdown">
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="hours">23</span>
+                            <span class="countdown-label">часов</span>
+                        </div>
+                        <div class="countdown-sep">:</div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="minutes">59</span>
+                            <span class="countdown-label">минут</span>
+                        </div>
+                        <div class="countdown-sep">:</div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="seconds">59</span>
+                            <span class="countdown-label">секунд</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="section section-dark cta-section" id="cta">
+        <div class="container">
+            <div class="cta-content fade-up">
+                <h2 class="cta-title">Начни зарабатывать <span class="gradient-text">уже сейчас</span></h2>
+                <p class="cta-text">Один курс — навык на всю жизнь. Инвестируй в себя и начни зарабатывать на монтаже уже через 30 дней.</p>
+                <a href="#pricing" class="btn btn-primary btn-lg">
+                    <span>Купить курс</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts / Footer -->
+    <footer class="footer" id="contacts">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">▶</span>
+                        <span class="logo-text">Montage<span class="logo-accent">Pro</span></span>
+                    </a>
+                    <p class="footer-desc">Курс по заработку на монтаже видео от Даниила. Научись зарабатывать от 500€ в месяц за 30 дней.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="#about">О курсе</a></li>
+                        <li><a href="#program">Программа</a></li>
+                        <li><a href="#reviews">Отзывы</a></li>
+                        <li><a href="#pricing">Тарифы</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Контакты</h4>
+                    <ul>
+                        <li>
+                            <a href="https://t.me/" target="_blank" rel="noopener">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18 1.897-.962 6.502-1.359 8.627-.168.9-.5 1.201-.82 1.23-.697.064-1.226-.461-1.901-.903-1.058-.693-1.656-1.124-2.683-1.8-1.185-.779-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.248-.024c-.106.024-1.793 1.139-5.062 3.345-.479.329-.913.489-1.302.481-.428-.009-1.252-.242-1.865-.442-.751-.244-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.831-2.529 6.998-3.015 3.333-1.386 4.025-1.627 4.477-1.635.099-.002.321.023.465.141.12.098.153.229.168.332.015.103.034.336.019.518z"/></svg>
+                                Telegram
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:info@montagepro.com">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                                info@montagepro.com
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 MontagePro. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal overlay" id="purchaseModal">
+        <div class="modal-container">
+            <button class="modal-close" id="closeModal" aria-label="Закрыть">×</button>
+            <h3 class="modal-title">Оставить заявку</h3>
+            <p class="modal-subtitle">Заполните форму, и мы свяжемся с вами в ближайшее время.</p>
+            
+            <form id="purchaseForm" class="purchase-form">
+                <div class="form-group">
+                    <label for="userName">Ваше имя</label>
+                    <input type="text" id="userName" class="form-control" placeholder="Например, Иван" autocomplete="off">
+                    <div class="form-error" id="nameError">Пожалуйста, введите корректное имя (только буквы).</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="contactType">Способ связи</label>
+                    <div class="contact-types">
+                        <label class="contact-type-label">
+                            <input type="radio" name="contactType" value="telegram" checked>
+                            <span class="contact-type-btn">Telegram</span>
+                        </label>
+                        <label class="contact-type-label">
+                            <input type="radio" name="contactType" value="email">
+                            <span class="contact-type-btn">E-mail</span>
+                        </label>
+                        <label class="contact-type-label">
+                            <input type="radio" name="contactType" value="phone">
+                            <span class="contact-type-btn">Телефон</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactInfo" id="contactLabel">Ваш Telegram</label>
+                    <input type="text" id="contactInfo" class="form-control" placeholder="@username" autocomplete="off">
+                    <div class="form-error" id="contactError">Обязательно наличие @ для Telegram.</div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full modal-submit">Отправить заявку</button>
+                <div class="form-success" id="formSuccess">Мы скоро с тобой свяжемся!</div>
+                <div class="form-error form-error-spam" id="spamError">Вы уже отправляли заявку. Пожалуйста, подождите 5 минут.</div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
